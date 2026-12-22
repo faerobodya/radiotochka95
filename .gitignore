@@ -1,0 +1,21 @@
+# Rust build outputs
+/target/
+/dist/
+**/*.rs.bk
+
+# Android / Google TV intermediate build dirs & signing secrets
+android/build/
+android-tv/build/
+**/*.idsig
+**/*.apk.idsig
+
+# Keep public certs optional, NEVER commit private PFX / keystore keys if repo goes public
+certs/*.pfx
+certs/*.p12
+android/debug.keystore
+
+# Windows / OS / IDE artifacts
+Thumbs.db
+desktop.ini
+*.log
+.DS_Store
