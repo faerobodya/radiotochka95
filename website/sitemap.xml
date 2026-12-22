@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://radiotochka95.netlify.app/old-android-radio.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://radiotochka95.netlify.app/google-tv-radio.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://radiotochka95.netlify.app/terms.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>

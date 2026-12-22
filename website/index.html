@@ -44,6 +44,46 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Як слухати Українське Радіо, Промінь, Культуру та Хіт ФМ на Windows без браузера?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Завантажте інсталятор або портативний файл Радіо-Точка 95 для Windows 10/11. У програмі доступні всі станції Суспільного, Хіт ФМ, Radio ROKS, FaeroFM, живий 5-смуговий еквалайзер, запис пісень у MP3 та режим звуку кухонної радіоточки."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Чи працює плеєр на старому телефоні з Android 2.3, 4.1, 4.4 або 5.0?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Так! Спеціальний легкий APK вагою 41 КБ підтримує старі версії Android починаючи з 2.3.3 Gingerbread, Android 4.x і 5.0+, включно з записом пісень, нарізкою MP3-ріалтонів, темами та таймером сну."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Як встановити українське радіо на Google TV, Android TV або Xiaomi Mi Box?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Для телевізорів і приставок випущено окремий файл Radiotochka95-GoogleTV.apk з інтерфейсом під пульт ДУ (D-Pad), ТБ-банером, живим VFD-осцилографом і таймером сну."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Як записати цілу пісню з радіо та зробити ріалтон на кнопковий телефон?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Натисніть «Записати наступну пісню» — плеєр дочекається старту треку й автоматично зупинить запис наприкінці. На вкладці «Кнопковий телефон» можна вирізати уривок у MP3 або WAV 16kHz і перекинути на Nokia через USB або Bluetooth."
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="assets/radiotochka.ico" />
   <link rel="stylesheet" href="style95.css" />
 </head>
@@ -118,9 +158,12 @@
           <!-- Right: Official Banner Logo + Pitch + Downloads -->
           <div class="bevel-sunken" style="background:rgba(255,255,255,0.9); color:#111; display:flex; flex-direction:column; justify-content:space-between;">
             <div>
-              <div style="margin-bottom:8px;">
+              <div style="margin-bottom:6px;">
                 <img src="assets/logo.png" alt="Радіо-Точка 95 Лого" style="max-width:100%; height:auto; image-rendering:pixelated; display:block;" />
               </div>
+              <h1 style="margin:0 0 6px; font-size:16px; color:#3d200e; line-height:1.25;" data-i18n="heroH1">
+                Радіо-Точка 95 — безкоштовний ретро радіо-плеєр Суспільного для Windows, Android 2.3+ і Google TV
+              </h1>
               <p style="margin:0 0 8px; font-size:14px;" data-i18n="heroP1">
                 <strong>Пам'ятаєш, коли слухали з радіоточок?</strong> Тепла кухонна радіо-точка на стіні, Winamp 90-х, новорічні неонові гірлянди й магія GeoCities. Якщо хочеш згадати справжній вайб старого софтвейра — <strong>завантажуй наш додаток</strong>!
               </p>
@@ -448,6 +491,38 @@
       </div>
     </div>
 
+    <!-- FAQ & Search Guides Section (Great for Google SEO & Users!) -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><h2 style="margin:0; font-size:12.5px; font-weight:bold;" data-i18n="faqTitle">❓ Часті питання (FAQ) та інструкції: Windows, старий Android, Google TV</h2></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <div class="bevel-sunken" style="background:rgba(255,255,255,0.92); color:#111; line-height:1.5; margin-bottom:10px;" data-i18n-html="faqBody">
+          <h3 style="margin:4px 0;">1. Як слухати Українське Радіо, Промінь, Культуру та Хіт ФМ на Windows 10/11 без браузера?</h3>
+          <p style="margin:0 0 8px;">Завантажте безкоштовну програму <strong>Радіо-Точка 95</strong> (Setup або портативний .EXE). Плеєр на Rust працює з мінімальним навантаженням, дає звук «дротової радіоточки» або Hi-Fi 192 kbps, 5-смуговий еквалайзер, 6 Video-GIF та запис ефіру в MP3.</p>
+
+          <h3 style="margin:4px 0;">2. Чи працює на старому телефоні з Android 2.3, 4.1, 4.4 чи 5.0?</h3>
+          <p style="margin:0 0 8px;">Так! Версія <code>Radiotochka95-Android-2.3-5.0.apk</code> важить лише ~41 КБ і спеціально зібрана під старі смартфони без Play Market. Детальніше: <a href="old-android-radio.html"><strong>📖 Інструкція для старого Android 2.3–5.0</strong></a>.</p>
+
+          <h3 style="margin:4px 0;">3. Як встановити радіо на телевізор Google TV або приставку Xiaomi Mi Box 2G?</h3>
+          <p style="margin:0 0 8px;">Ми зробили окремий APK <code>Radiotochka95-GoogleTV.apk</code> з керуванням пультом (D-Pad), ТБ-банером і візуалізатором на весь екран. Детальніше: <a href="google-tv-radio.html"><strong>📺 Інструкція для Google TV та Mi Box</strong></a>.</p>
+
+          <h3 style="margin:4px 0;">4. Як записати цілу пісню з радіо та зробити ріалтон на кнопковий телефон?</h3>
+          <p style="margin:0 0 8px;">Натисніть <em>«Записати наступну пісню»</em> — плеєр дочекається її початку і сам зупиниться в кінці треку. Далі на вкладці <em>«Кнопковий телефон»</em> виріжте 15–30 секунд у MP3/WAV та перекиньте на Nokia по USB або Bluetooth.</p>
+
+          <h3 style="margin:4px 0;">5. Чому Windows Defender може показувати «Невідомий видавець»?</h3>
+          <p style="margin:0;">Обидва файли для Windows мають SHA-256 підпис розробника і PE-метадані, але для нових інді-програм SmartScreen накопичує репутацію поступово. Код відкритий на <a href="https://github.com/faerobodya/radiotochka95" target="_blank" rel="noopener">GitHub</a> — можете перевірити або зібрати самостійно.</p>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a class="btn-95" href="old-android-radio.html">📱 Гайд: Радіо на старий Android 2.3–5.0</a>
+          <a class="btn-95" href="google-tv-radio.html">📺 Гайд: Радіо на Google TV / Xiaomi Mi Box</a>
+          <a class="btn-95" href="https://github.com/faerobodya/radiotochka95" target="_blank" rel="noopener">💻 Вихідний код на GitHub</a>
+        </div>
+      </div>
+    </div>
+
     <!-- Bottom Legal, Bugs & Fan Disclaimer -->
     <div class="win-window">
       <div class="win-titlebar">
@@ -501,6 +576,7 @@
         chkNy: "⏳ Відлік НР",
         specAd: "РЕКЛАМА:",
         heroP1: "<strong>Пам'ятаєш, коли слухали з радіоточок?</strong> Тепла кухонна радіо-точка на стіні, Winamp 90-х, новорічні неонові гірлянди й магія GeoCities. Якщо хочеш згадати справжній вайб старого софтвейра — <strong>завантажуй наш додаток</strong>!",
+        heroH1: "Радіо-Точка 95 — безкоштовний ретро радіо-плеєр Суспільного для Windows, Android 2.3+ і Google TV",
         heroP2: "Усі твої улюблені станції Суспільного, Хіт ФМ, Radio ROKS, FaeroFM — з обкладинками, програмою передач, історією, реальними Video-GIF, 5-смуговим еквалайзером, записом наступної пісні, ріалтонами на кнопковий телефон, Chromecast і окремими APK для <strong>Google TV / Xiaomi Mi Box</strong> та старого <strong>Android 2.3–10+</strong>!",
         dlWinSetup: "💾 ЗАВАНТАЖИТИ ДЛЯ WINDOWS (Setup .EXE)",
         dlWinPort: "⚡ Портативний .EXE",
@@ -524,6 +600,7 @@
         donateTitle: "🏦 Підтримати проєкт «Радіо-Точка 95» (Монобанка)",
         donatePitch: "Подобається вайб старої радіоточки, неонові гірлянди й безкоштовний плеєр без реклами? Якщо маєш бажання та можливість — можеш <strong>добровільно пригостити автора кавою</strong> через офіційну Монобанку проєкту!",
         donateBtn: "🫙 ПІДТРИМАТИ НА МОНОБАНКУ",
+        faqTitle: "❓ Часті питання (FAQ) та інструкції: Windows, старий Android, Google TV",
         footerTitle: "ℹ Документи, Баги та Примітка",
         linkPrivacy: "📄 Політика конфіденційності",
         linkTerms: "📜 Правила використання",
@@ -540,6 +617,7 @@
         chkNy: "⏳ Отсчёт НГ",
         specAd: "РЕКЛАМА:",
         heroP1: "<strong>Помнишь, как слушали радиоточки?</strong> Тёплая радиоточка на стене, Winamp 90-х, новогодние неоновые гирлянды и магия GeoCities. Если хочешь вспомнить настоящий вайб старого софта — <strong>скачивай наше приложение</strong>!",
+        heroH1: "Радио-Точка 95 — бесплатный ретро радио-плеер Суспільного для Windows, Android 2.3+ и Google TV",
         heroP2: "Любимые станции Суспільного, Хит ФМ, Radio ROKS, FaeroFM и независимые антивоенные радиостанции — с обложками, программой передач, реальными Video-GIF, 5-полосным эквалайзером, записью следующей песни, реалтонами для кнопочных телефонов, Chromecast и отдельными APK для <strong>Google TV / Xiaomi Mi Box</strong> и <strong>Android 2.3–10+</strong>!",
         dlWinSetup: "💾 СКАЧАТЬ ДЛЯ WINDOWS (Setup .EXE)",
         dlWinPort: "⚡ Портативный .EXE",
@@ -563,6 +641,7 @@
         donateTitle: "🏦 Поддержать проект «Радио-Точка 95» (Монобанка)",
         donatePitch: "Нравится вайб старой радиоточки, неоновые гирлянды и бесплатный плеер без рекламы? Если есть желание и возможность — можешь <strong>добровольно угостить автора кофе</strong> через официальную Монобанку проекта!",
         donateBtn: "🫙 ПОДДЕРЖАТЬ НА МОНОБАНКУ",
+        faqTitle: "❓ Частые вопросы (FAQ) и инструкции: Windows, старый Android, Google TV",
         footerTitle: "ℹ Документы, Баги и Примечание",
         linkPrivacy: "📄 Политика конфиденциальности",
         linkTerms: "📜 Правила использования",
@@ -578,7 +657,8 @@
       featList2: "<ul><li><strong>Целые песни без обрывов:</strong> <em>«Скачать следующую (целиком)»</em> ждёт начала трека и автостопится в конце.</li><li><strong>Кнопочный телефон (ПК и Android):</strong> анимированный Nokia-экран, нарезка <strong>реалтонов MP3</strong> из записей (на ПК ещё WAV 16kHz).</li><li><strong>Сброс на телефон:</strong> копирование на SD/USB-флешку или отправка по Bluetooth (<code>fsquirt.exe</code>).</li><li><strong>Обложки и история:</strong> альбомы, мюзиклы и расписание передач.</li></ul>",
       featList3: "<ul><li><strong>Обновление из приложения и Video-GIF:</strong> проверка <code>version.json</code>, реальные анимированные Video-GIF, полный экран <code>F11</code> и 5-полосный эквалайзер!</li><li><strong>Отдельный Google TV / Mi Box (.APK):</strong> интерфейс под пульт (D-Pad), живой VFD-осциллограф, гирлянда и снег на телевизоре!</li><li><strong>Android 2.3–10+ (.APK) + Chromecast:</strong> 3 темы, все 11 станций, запись, реалтоны и ТВ Cast (с Android 10+).</li><li><strong>«Звук Радио-точки» DSP:</strong> тёплый фильтр проводного радио, VFD-спектр, VU-метры, будильник.</li></ul>",
       changelogTable: "<table class=\"features-table\"><tr><th style=\"width:14%;\">Версия</th><th style=\"width:22%;\">Платформа</th><th style=\"width:64%;\">Что добавлено и исправлено</th></tr><tr><td><strong>v1.3.1</strong><br><span style=\"color:#007700; font-size:11px;\">● АКТУАЛЬНАЯ</span></td><td>Windows PC + Сайт + Google TV</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Исправлены фризы при воспроизведении:</strong> убрано покадровое копирование обложки/расписания в UI, аудиобуфер переведён на неблокирующий <code>try_lock()</code> со стартовым буфером ~185 мс.</li><li><strong>Цифровая подпись SHA-256 + Windows PE-ресурсы:</strong> добавлены иконка, UAC-манифест (<code>asInvoker</code>), свойства версии в <code>.exe</code> и Authenticode-подпись с меткой времени.</li><li><strong>SEO-оптимизация сайта:</strong> добавлены <code>og_preview.png</code> (1200×630), <code>sitemap.xml</code>, <code>robots.txt</code> и Schema.org разметка для поиска Google.</li></ul></td></tr><tr><td><strong>v1.3.0</strong></td><td>Windows PC + Google TV + Сайт</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Отдельное приложение для Google TV / Android TV:</strong> интерфейс под пульт (D-Pad), ТВ-баннер, 11 станций, живой VFD-осциллограф, новогодний снег/гирлянда, таймер сна и режим <em>«ТВ-Экран»</em> (идеально для Xiaomi Mi Box!).</li><li><strong>Полноэкранный режим (F11 / кнопка ⛶):</strong> разворачивание плеера на весь экран с адаптивной нижней панелью.</li><li><strong>Скрытая история эфиров:</strong> «Последние песни и эфиры» вынесены в отдельное всплывающее окно по кнопке <em>«📜 История»</em>, освобождая главный экран.</li><li><strong>Новая просторная «✨ Панель крутости»:</strong> 6 реальных анимированных Video-GIF сцен (<em>Кибер-ПК</em>, <em>Зимнее Кафе</em>, <em>Ночная Комната</em>, <em>Мост</em>, <em>Неоновый Дождь</em>, <em>Стример</em>) + свои GIF, VFD-спектр, осциллограф и GeoCities 90s.</li><li><strong>Вкладки в настройках + 5-полосный эквалайзер:</strong> подвкладки (<em>Эквалайзер</em>, <em>Оформление</em>, <em>Запись и GIF</em>, <em>Обновление</em>), реальный EQ 60Hz–12kHz, 7 пресетов, Стерео и Баланс.</li><li><strong>Рабочая «📻 Программа передач»:</strong> обновлён парсер <code>ukr.radio</code> с подсветкой <em>🔴 СЕЙЧАС В ЭФИРЕ</em> и кнопкой обновления.</li></ul></td></tr><tr><td><strong>v1.2.0</strong></td><td>Windows PC + Android + Сайт</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Android:</strong> добавлены ключевые фичи ПК — 3 ретро-темы, пиксельный снег, гирлянда, отсчёт до НГ, 11 станций, УКР/РУС, запись следующей песни, нарезка MP3-реалтонов, таймер сна и <strong>ТВ Cast (только с Android 10+)</strong>.</li><li><strong>Windows PC:</strong> исправлено переполнение текста в кнопках/VFD-рамках, расширено окно, все мелкие опции собраны во вкладку <em>«⚙ Настройки / Обнова»</em>.</li><li><strong>Кнопка 88×31 и сайт:</strong> новая ретро-кнопка <code>button.gif</code> на основе логотипа + таблица изменений на сайте.</li></ul></td></tr><tr><td><strong>v1.1.1</strong></td><td>Windows PC + Сайт</td><td>Подключено автообновление к <code>radiotochka95.netlify.app/version.json</code> с поддержкой минорных патчей <code>X.Y.Z</code>.</td></tr><tr><td><strong>v1.1.0</strong></td><td>Windows PC + Android + Сайт</td><td>Двуязычие УКР/РУС, отсчёт до Нового года, вкладка «Кнопочный телефон» + нарезка реалтонов MP3/WAV, первый APK для Android 2.3–5.0, логотип и независимые антивоенные станции.</td></tr><tr><td><strong>v1.0.0</strong></td><td>Windows PC + Сайт</td><td>Первый релиз на Rust: 3 скина (Радио-Точка 95, Новый Год 98, GeoCities 97), Суспільне + Хит ФМ / Radio ROKS / FaeroFM, запись эфира, Chromecast, DSP «Радио-точка» и ретро-сайт.</td></tr></table>",
-      donateRules: "<strong>⚖ Важные юридические правила и условия поддержки (без проблем с законом):</strong><ul style=\"margin:4px 0 0; padding-left:18px;\"><li><strong>Исключительно добровольный дар:</strong> любой перевод является добровольным безвозмездным дарением физическому лицу — автору некоммерческого хобби-проекта (по ст. 717–730 ГК Украины), а не оплатой товара, услуги, подписки или рекламы.</li><li><strong>Всё на 100% бесплатно:</strong> приложение «Радио-Точка 95» открыто и бесплатно для всех («AS IS»). Перевод <strong>не даёт</strong> никаких платных функций, VIP-привилегий, коммерческих лицензий, рекламных мест и не предусматривает лотерей или розыгрышей.</li><li><strong>Не является государственным или благотворительным фондом:</strong> это личная банка поддержки разработки, хостинга и тестирования старого «железа», а не официальный публичный сбор благотворительной организации/фонда.</li><li><strong>Никакой связи с вещателями:</strong> средства не собираются от имени или в пользу АО «НСТУ» (Суспільне), Хит ФМ, Radio ROKS, FaeroFM либо других радиостанций и не являются платой за трансляцию или музыку.</li><li><strong>Безопасность и возрастные требования (18+):</strong> платёж обрабатывается исключительно на защищённой странице АО «Универсал Банк» (monobank); этот сайт не собирает данные банковских карт. Переводы предназначены для совершеннолетних (18+) или с согласия законных представителей. По всем вопросам: <a href=\"mailto:bogdanmykhemail096@gmail.com\">bogdanmykhemail096@gmail.com</a>.</li></ul>"
+      donateRules: "<strong>⚖ Важные юридические правила и условия поддержки (без проблем с законом):</strong><ul style=\"margin:4px 0 0; padding-left:18px;\"><li><strong>Исключительно добровольный дар:</strong> любой перевод является добровольным безвозмездным дарением физическому лицу — автору некоммерческого хобби-проекта (по ст. 717–730 ГК Украины), а не оплатой товара, услуги, подписки или рекламы.</li><li><strong>Всё на 100% бесплатно:</strong> приложение «Радио-Точка 95» открыто и бесплатно для всех («AS IS»). Перевод <strong>не даёт</strong> никаких платных функций, VIP-привилегий, коммерческих лицензий, рекламных мест и не предусматривает лотерей или розыгрышей.</li><li><strong>Не является государственным или благотворительным фондом:</strong> это личная банка поддержки разработки, хостинга и тестирования старого «железа», а не официальный публичный сбор благотворительной организации/фонда.</li><li><strong>Никакой связи с вещателями:</strong> средства не собираются от имени или в пользу АО «НСТУ» (Суспільне), Хит ФМ, Radio ROKS, FaeroFM либо других радиостанций и не являются платой за трансляцию или музыку.</li><li><strong>Безопасность и возрастные требования (18+):</strong> платёж обрабатывается исключительно на защищённой странице АО «Универсал Банк» (monobank); этот сайт не собирает данные банковских карт. Переводы предназначены для совершеннолетних (18+) или с согласия законных представителей. По всем вопросам: <a href=\"mailto:bogdanmykhemail096@gmail.com\">bogdanmykhemail096@gmail.com</a>.</li></ul>",
+      faqBody: "<h3 style=\"margin:4px 0;\">1. Как слушать Українське Радіо, Промінь, Культуру и Хит ФМ на Windows 10/11 без браузера?</h3><p style=\"margin:0 0 8px;\">Скачайте бесплатную программу <strong>Радио-Точка 95</strong> (Setup или портативный .EXE). Плеер на Rust даёт звук проводной радиоточки или Hi-Fi 192 kbps, 5-полосный эквалайзер, 6 Video-GIF и запись эфира в MP3.</p><h3 style=\"margin:4px 0;\">2. Работает ли на старом телефоне с Android 2.3, 4.1, 4.4 или 5.0?</h3><p style=\"margin:0 0 8px;\">Да! Версия <code>Radiotochka95-Android-2.3-5.0.apk</code> весит всего ~41 КБ и работает даже на старых смартфонах без Play Market. Подробнее: <a href=\"old-android-radio.html\"><strong>📖 Инструкция для старого Android 2.3–5.0</strong></a>.</p><h3 style=\"margin:4px 0;\">3. Как установить радио на телевизор Google TV или приставку Xiaomi Mi Box 2G?</h3><p style=\"margin:0 0 8px;\">Доступен отдельный APK <code>Radiotochka95-GoogleTV.apk</code> с управлением пультом (D-Pad), ТВ-баннером и визуализатором на весь экран. Подробнее: <a href=\"google-tv-radio.html\"><strong>📺 Инструкция для Google TV и Mi Box</strong></a>.</p><h3 style=\"margin:4px 0;\">4. Как записать целую песню с радио и сделать реалтон на кнопочный телефон?</h3><p style=\"margin:0 0 8px;\">Нажмите <em>«Записать следующую песню»</em> — плеер дождётся начала трека и остановится в конце. Во вкладке <em>«Кнопочный телефон»</em> можно нарезать MP3/WAV и сбросить на Nokia по USB или Bluetooth.</p><h3 style=\"margin:4px 0;\">5. Почему Windows Defender может предупреждать при первом запуске?</h3><p style=\"margin:0;\">Оба файла для Windows подписаны SHA-256 и содержат PE-метаданные, но репутация SmartScreen для новых инди-программ набирается со временем. Исходный код открыт на <a href=\"https://github.com/faerobodya/radiotochka95\" target=\"_blank\" rel=\"noopener\">GitHub</a>.</p>"
     };
 
     let currentLang = 'uk';
