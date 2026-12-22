@@ -1,17 +1,14 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Радіо-Точка 95 — Суспільне Радіо у стилі 90-х" width="520" />
-
+  <img src="https://radiotochka95.netlify.app/assets/logo.png" alt="Радіо-Точка 95 — Суспільне Радіо у стилі 90-х" width="520" />
   <h1>📻 Радіо-Точка 95 (v1.3.1)</h1>
   <p><strong>Автентичний ретро радіо-плеєр епохи 90-х: кухонна радіоточка, Winamp, неонові гірлянди, реальні Video-GIF, нарізка ріалтонів на кнопковий телефон, Chromecast та окремі додатки для Windows, Android (від 2.3!) і Google TV.</strong></p>
-
   <p>
     <a href="https://radiotochka95.netlify.app/">🌐 Офіційний сайт</a> •
     <a href="https://radiotochka95.netlify.app/downloads/Radiotochka95-Setup.exe">💾 Завантажити Windows Setup</a> •
     <a href="https://radiotochka95.netlify.app/downloads/Radiotochka95-Android-2.3-5.0.apk">🤖 Android 2.3–10+ APK</a> •
     <a href="https://radiotochka95.netlify.app/downloads/Radiotochka95-GoogleTV.apk">📺 Google TV / Mi Box APK</a>
   </p>
-
-  <img src="website/button.gif" alt="Радіо-Точка 95 88x31" width="88" height="31" />
+  <img src="https://radiotochka95.netlify.app/button.gif" alt="Радіо-Точка 95 88x31" width="88" height="31" />
 </div>
 
 ---
@@ -64,11 +61,11 @@
 
 | Радіо-Точка 1995 | Новорічна Гірлянда 1998 |
 | :---: | :---: |
-| ![Радіо-Точка 1995](website/screenshots/screen_radiotochka.png) | ![Новорічна 1998](website/screenshots/screen_newyear.png) |
+| ![Радіо-Точка 1995](https://radiotochka95.netlify.app/screenshots/screen_radiotochka.png) | ![Новорічна 1998](https://radiotochka95.netlify.app/screenshots/screen_newyear.png) |
 
 | GeoCities / Win95 1997 | Chromecast (ТБ) і Запис |
 | :---: | :---: |
-| ![GeoCities 1997](website/screenshots/screen_geocities.png) | ![Chromecast](website/screenshots/screen_chromecast.png) |
+| ![GeoCities 1997](https://radiotochka95.netlify.app/screenshots/screen_geocities.png) | ![Chromecast](https://radiotochka95.netlify.app/screenshots/screen_chromecast.png) |
 
 ---
 
