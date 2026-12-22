@@ -1,0 +1,408 @@
+/* Authentic 1995-1998 Windows 95 + GeoCities + Radio-Tochka Stylesheet */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --desktop-bg: #008080;
+  --win-face: #c0c0c0;
+  --win-light: #ffffff;
+  --win-mid: #dfdfdf;
+  --win-shadow: #808080;
+  --win-dark: #000000;
+  --title-bg: #000080;
+  --title-fg: #ffffff;
+  --text: #000000;
+  --lcd-bg: #08160c;
+  --lcd-fg: #39ff14;
+  --lcd-amber: #ffbe28;
+  --link: #0000ee;
+  --visited: #551a8b;
+}
+
+body.theme-radiotochka {
+  --desktop-bg: #3b2a1e;
+  --win-face: #dcd0b4;
+  --win-light: #fcf6e8;
+  --win-mid: #ece2c8;
+  --win-shadow: #8c7e64;
+  --win-dark: #382a1e;
+  --title-bg: #5c341c;
+  --title-fg: #ffeebe;
+  --text: #1c140e;
+  --link: #8b2500;
+}
+
+body.theme-newyear {
+  --desktop-bg: #0b132b;
+  --win-face: #1c284a;
+  --win-light: #7d9bd7;
+  --win-mid: #283864;
+  --win-shadow: #0e1426;
+  --win-dark: #050814;
+  --title-bg: #8c1224;
+  --title-fg: #fff4a0;
+  --text: #eaf3ff;
+  --link: #00ffff;
+  --visited: #ff99ff;
+}
+
+body {
+  margin: 0;
+  padding: 12px 10px 36px;
+  background-color: var(--desktop-bg);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px, 29px 29px;
+  background-position: 0 0, 14px 19px;
+  color: var(--text);
+  font-family: "Tahoma", "MS Sans Serif", "Microsoft Sans Serif", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--link);
+}
+a:visited {
+  color: var(--visited);
+}
+
+.page-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* Classic Win95 3D Bevels */
+.win-window {
+  background: var(--win-face);
+  border-top: 2px solid var(--win-light);
+  border-left: 2px solid var(--win-light);
+  border-right: 2px solid var(--win-dark);
+  border-bottom: 2px solid var(--win-dark);
+  box-shadow: inset 1px 1px 0 var(--win-mid), inset -1px -1px 0 var(--win-shadow), 4px 4px 0 rgba(0, 0, 0, 0.38);
+  padding: 3px;
+  margin-bottom: 14px;
+}
+
+.win-titlebar {
+  background: var(--title-bg);
+  color: var(--title-fg);
+  padding: 4px 6px;
+  font-weight: bold;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.win-title-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.win-title-btns {
+  display: flex;
+  gap: 2px;
+}
+
+.win-ctrl {
+  width: 16px;
+  height: 15px;
+  background: var(--win-face);
+  color: #000000;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 12px;
+  text-align: center;
+  cursor: default;
+}
+
+.win-body {
+  padding: 10px;
+}
+
+.bevel-sunken {
+  border-top: 2px solid var(--win-shadow);
+  border-left: 2px solid var(--win-shadow);
+  border-right: 2px solid var(--win-light);
+  border-bottom: 2px solid var(--win-light);
+  box-shadow: inset 1px 1px 0 var(--win-dark);
+  padding: 8px;
+}
+
+.bevel-raised {
+  background: var(--win-face);
+  border-top: 2px solid var(--win-light);
+  border-left: 2px solid var(--win-light);
+  border-right: 2px solid var(--win-dark);
+  border-bottom: 2px solid var(--win-dark);
+  box-shadow: inset -1px -1px 0 var(--win-shadow);
+  padding: 8px;
+}
+
+.btn-95 {
+  display: inline-block;
+  background: var(--win-face);
+  color: var(--text);
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-top: 2px solid var(--win-light);
+  border-left: 2px solid var(--win-light);
+  border-right: 2px solid var(--win-dark);
+  border-bottom: 2px solid var(--win-dark);
+  box-shadow: inset -1px -1px 0 var(--win-shadow);
+  cursor: pointer;
+}
+
+.btn-95:hover {
+  filter: brightness(1.06);
+}
+
+.btn-95:active,
+.btn-95.active {
+  border-top: 2px solid var(--win-dark);
+  border-left: 2px solid var(--win-dark);
+  border-right: 2px solid var(--win-light);
+  border-bottom: 2px solid var(--win-light);
+  box-shadow: inset 1px 1px 0 var(--win-shadow);
+  background: var(--title-bg);
+  color: var(--title-fg);
+}
+
+.btn-download {
+  font-size: 15px;
+  padding: 10px 20px;
+  background: #ffe066;
+  color: #141008 !important;
+  border-top: 2px solid #fff8cc;
+  border-left: 2px solid #fff8cc;
+  border-right: 2px solid #5c3a00;
+  border-bottom: 2px solid #5c3a00;
+}
+
+.btn-download:hover {
+  background: #ffea8a;
+}
+
+/* VFD LCD Display */
+.vfd-box {
+  background: var(--lcd-bg);
+  color: var(--lcd-fg);
+  font-family: "Lucida Console", "Courier New", monospace;
+  border-top: 2px solid var(--win-shadow);
+  border-left: 2px solid var(--win-shadow);
+  border-right: 2px solid var(--win-light);
+  border-bottom: 2px solid var(--win-light);
+  padding: 8px 10px;
+}
+
+.vfd-amber {
+  color: var(--lcd-amber);
+}
+
+/* Rainbow HR from 1997 GeoCities */
+.rainbow-hr {
+  height: 5px;
+  border: 0;
+  margin: 12px 0;
+  background: linear-gradient(
+    90deg,
+    #ff0000 0% 16.6%,
+    #ffa500 16.6% 33.3%,
+    #ffff00 33.3% 50%,
+    #00dc3c 50% 66.6%,
+    #00beff 66.6% 83.3%,
+    #d23cff 83.3% 100%
+  );
+}
+
+/* Retro Speaker Grille */
+.speaker-grille {
+  background-color: #423022;
+  background-image: radial-gradient(#120c08 2.2px, transparent 2.4px);
+  background-size: 9px 9px;
+  border-top: 2px solid #22160e;
+  border-left: 2px solid #22160e;
+  border-right: 2px solid #fff8e6;
+  border-bottom: 2px solid #fff8e6;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 112px;
+}
+
+.speaker-badge {
+  background: #c6b28a;
+  color: #2a1a10;
+  font-family: "Lucida Console", monospace;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-top: 2px solid #fff8e6;
+  border-left: 2px solid #fff8e6;
+  border-right: 2px solid #423022;
+  border-bottom: 2px solid #423022;
+}
+
+/* Neon Christmas Garland */
+.garland-strip {
+  width: 100%;
+  height: 36px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding-top: 4px;
+  background: rgba(8, 12, 24, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.garland-strip::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 5px;
+  height: 3px;
+  background: #165c26;
+}
+
+.bulb {
+  width: 10px;
+  height: 15px;
+  border-radius: 50% 50% 60% 60%;
+  margin-top: 5px;
+  position: relative;
+  border-top: 4px solid #34383c;
+  animation: blink-bulb 1.4s infinite alternate;
+}
+
+.bulb:nth-child(5n + 1) { background: #ff2d37; box-shadow: 0 0 10px #ff2d37; animation-delay: 0s; }
+.bulb:nth-child(5n + 2) { background: #ffdc23; box-shadow: 0 0 10px #ffdc23; animation-delay: 0.28s; }
+.bulb:nth-child(5n + 3) { background: #2dff6e; box-shadow: 0 0 10px #2dff6e; animation-delay: 0.56s; }
+.bulb:nth-child(5n + 4) { background: #23d7ff; box-shadow: 0 0 10px #23d7ff; animation-delay: 0.84s; }
+.bulb:nth-child(5n + 5) { background: #ff41eb; box-shadow: 0 0 10px #ff41eb; animation-delay: 1.12s; }
+
+@keyframes blink-bulb {
+  0%, 40% { opacity: 1; transform: scale(1.04); }
+  65%, 100% { opacity: 0.3; box-shadow: none; transform: scale(0.95); }
+}
+
+/* Grids */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.stations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+
+.screens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 12px;
+}
+
+.features-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--win-face);
+}
+
+.features-table td,
+.features-table th {
+  border: 2px inset var(--win-shadow);
+  padding: 8px 10px;
+  vertical-align: top;
+}
+
+.screen-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 2px solid #000;
+  cursor: zoom-in;
+}
+
+.gif-bar {
+  background: #141428;
+  border: 2px inset var(--win-shadow);
+  padding: 6px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.gif-bar img {
+  image-rendering: pixelated;
+}
+
+/* Lightbox modal */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-inner {
+  max-width: 960px;
+  width: 100%;
+}
+
+.lightbox-inner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Pixel snow canvas */
+#snow-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.disclaimer-tiny {
+  font-size: 11px;
+  opacity: 0.88;
+  line-height: 1.4;
+}
+
+@media (max-width: 720px) {
+  .hero-grid,
+  .screens-grid {
+    grid-template-columns: 1fr;
+  }
+}

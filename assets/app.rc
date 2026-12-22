@@ -1,0 +1,31 @@
+1 ICON "radiotochka.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 1,3,1,0
+PRODUCTVERSION 1,3,1,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Suspilne Retro Fan Project (AI Edition)\0"
+      VALUE "FileDescription", "Radiotochka 95 - Retro Radio Player\0"
+      VALUE "FileVersion", "1.3.1.0\0"
+      VALUE "InternalName", "radiotochka-95\0"
+      VALUE "LegalCopyright", "Fan non-commercial software (1995-2026)\0"
+      VALUE "OriginalFilename", "radiotochka-95.exe\0"
+      VALUE "ProductName", "Radiotochka 95\0"
+      VALUE "ProductVersion", "1.3.1.0\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END

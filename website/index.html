@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📻 Радіо-Точка 95 — Слухати Суспільне Радіо онлайн у стилі 90-х | Windows, Android, Google TV</title>
+  <meta name="description" content="Безкоштовний ретро-плеєр «Радіо-Точка 95» для Windows, Android (від 2.3!) та Google TV / Mi Box. Українське Радіо, Промінь, Культура, Радіоточка, Хіт ФМ, Radio ROKS, запис пісень без обривів, ріалтони на кнопковий телефон, Video-GIF та 5-смуговий еквалайзер." />
+  <meta name="keywords" content="Радіо-Точка 95, Суспільне Радіо плеєр, Українське радіо онлайн, Радіо Промінь, Радіо Культура, ретро радіо 90-х, радіоточка на пк, радіо плеєр Windows, радіо на Google TV, радіо APK Android 4, запис пісень з радіо, безкоштовне українське радіо" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#5c341c" />
+  <link rel="canonical" href="https://radiotochka95.netlify.app/" />
+  <link rel="alternate" hreflang="uk" href="https://radiotochka95.netlify.app/" />
+  <link rel="alternate" hreflang="x-default" href="https://radiotochka95.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:site_name" content="Радіо-Точка 95" />
+  <meta property="og:title" content="📻 Радіо-Точка 95 — Ретро радіо-плеєр 90-х для Windows, Android і Google TV" />
+  <meta property="og:description" content="Тепла кухонна радіо-точка + Winamp 90-х + гірлянди! Слухай Суспільне, Хіт ФМ, Radio ROKS, записуй цілі пісні, ріж ріалтони на Nokia та встановлюй на Google TV без реклами." />
+  <meta property="og:url" content="https://radiotochka95.netlify.app/" />
+  <meta property="og:image" content="https://radiotochka95.netlify.app/og_preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="📻 Радіо-Точка 95 — Суспільне Радіо у стилі 90-х" />
+  <meta name="twitter:description" content="Ретро-плеєр для Windows, Android 2.3–10+ та Google TV із записом пісень, еквалайзером та Video-GIF." />
+  <meta name="twitter:image" content="https://radiotochka95.netlify.app/og_preview.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Радіо-Точка 95",
+    "operatingSystem": "Windows 10, Windows 11, Android, Google TV",
+    "applicationCategory": "MultimediaApplication",
+    "softwareVersion": "1.3.1",
+    "url": "https://radiotochka95.netlify.app/",
+    "downloadUrl": "https://radiotochka95.netlify.app/downloads/Radiotochka95-Setup.exe",
+    "image": "https://radiotochka95.netlify.app/og_preview.png",
+    "screenshot": "https://radiotochka95.netlify.app/screenshots/screen_radiotochka.png",
+    "description": "Безкоштовний ретро радіо-плеєр у стилі 90-х і кухонної радіоточки з онлайн-станціями Суспільного, Хіт ФМ, Radio ROKS, записом треків, еквалайзером і версією для Google TV.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "UAH"
+    }
+  }
+  </script>
+  <link rel="icon" href="assets/radiotochka.ico" />
+  <link rel="stylesheet" href="style95.css" />
+</head>
+<body class="theme-radiotochka">
+  <canvas id="snow-canvas"></canvas>
+
+  <div class="page-wrap">
+    <!-- Top Retro Neon Garland -->
+    <div id="garland" class="garland-strip" aria-hidden="true">
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+    </div>
+
+    <!-- Main Top Bar & Hero Window -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left">
+          <span data-i18n="winTitle">📻 РАДІО-ТОЧКА 95 v1.3.1 — ОФІЦІЙНА ФАН-СТОРІНКА (EST. 1995-2026)</span>
+        </div>
+        <div class="win-title-btns">
+          <span class="win-ctrl">_</span>
+          <span class="win-ctrl">□</span>
+          <span class="win-ctrl">×</span>
+        </div>
+      </div>
+
+      <div class="win-body">
+        <!-- Skin, Language & Mode Switcher -->
+        <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:8px;">
+          <strong data-i18n="styleLabel">Стиль:</strong>
+          <button class="btn-95 active" data-theme-btn="theme-radiotochka" onclick="setSiteTheme('theme-radiotochka')" data-i18n="skin1">📻 Радіо-точка 95</button>
+          <button class="btn-95" data-theme-btn="theme-newyear" onclick="setSiteTheme('theme-newyear')" data-i18n="skin2">🎄 Новий Рік 98</button>
+          <button class="btn-95" data-theme-btn="theme-geocities" onclick="setSiteTheme('theme-geocities')">🌐 GeoCities 97</button>
+          <label style="margin-left:6px; cursor:pointer;"><input type="checkbox" id="toggle-garland" checked onchange="toggleGarland()" /> <span data-i18n="chkGarland">🎄 Гірлянда</span></label>
+          <label style="cursor:pointer;"><input type="checkbox" id="toggle-snow" checked onchange="toggleSnow()" /> <span data-i18n="chkSnow">❄ Сніг</span></label>
+          <label style="cursor:pointer;"><input type="checkbox" id="toggle-ny" checked onchange="toggleCountdown()" /> <span data-i18n="chkNy">⏳ Відлік НР</span></label>
+          <span style="margin-left:auto; display:flex; gap:4px;">
+            <button class="btn-95 active" id="lang-uk" onclick="setSiteLang('uk')">🇺🇦 УКР</button>
+            <button class="btn-95" id="lang-ru" onclick="setSiteLang('ru')">🇷🇺 РУС</button>
+          </span>
+        </div>
+
+        <!-- New Year Countdown -->
+        <div id="ny-countdown" class="vfd-box" style="margin-bottom:6px; text-align:center; font-weight:bold;">
+          <span class="vfd-amber" id="ny-countdown-text">🎄 ДО НОВОГО РОКУ...</span>
+        </div>
+
+        <div class="vfd-box" style="margin-bottom: 10px; padding: 4px 8px;">
+          <marquee scrollamount="4" id="marquee-txt">
+            ★ ПАМ'ЯТАЄШ, КОЛИ СЛУХАЛИ З РАДІОТОЧОК? ★ СУСПІЛЬНЕ РАДІО + ХІТ ФМ + RADIO ROKS + FAEROFM ★ РІАЛТОНИ ДЛЯ КНОПКОВИХ ТЕЛЕФОНІВ + ANDROID 2.3–5.0 APK + CHROMECAST + АВТООНОВЛЕННЯ ★
+          </marquee>
+        </div>
+
+        <div class="hero-grid">
+          <!-- Left: Official Logo Emblem + VFD Specs -->
+          <div style="display:flex; flex-direction:column; gap:8px; align-items:center;">
+            <div class="bevel-sunken" style="padding:6px; background:#2b1e14; text-align:center;">
+              <img src="assets/logo_emblem.png" alt="Логотип Радіо-Точка 95" style="width:168px; height:168px; display:block; image-rendering:pixelated;" />
+            </div>
+            <div class="vfd-box" style="font-size:11.5px; width:100%;">
+              <div><span class="vfd-amber">● ВЕРСІЯ:</span> 1.3.1 (UPD)</div>
+              <div><span class="vfd-amber">WINDOWS:</span> x64 (10/11)</div>
+              <div><span class="vfd-amber">ANDROID:</span> 2.3.3 – 10+</div>
+              <div><span class="vfd-amber">GOOGLE TV:</span> Android TV 5–14+</div>
+              <div><span class="vfd-amber" data-i18n="specAd">РЕКЛАМА:</span> 0%</div>
+            </div>
+          </div>
+
+          <!-- Right: Official Banner Logo + Pitch + Downloads -->
+          <div class="bevel-sunken" style="background:rgba(255,255,255,0.9); color:#111; display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div style="margin-bottom:8px;">
+                <img src="assets/logo.png" alt="Радіо-Точка 95 Лого" style="max-width:100%; height:auto; image-rendering:pixelated; display:block;" />
+              </div>
+              <p style="margin:0 0 8px; font-size:14px;" data-i18n="heroP1">
+                <strong>Пам'ятаєш, коли слухали з радіоточок?</strong> Тепла кухонна радіо-точка на стіні, Winamp 90-х, новорічні неонові гірлянди й магія GeoCities. Якщо хочеш згадати справжній вайб старого софтвейра — <strong>завантажуй наш додаток</strong>!
+              </p>
+              <p style="margin:0 0 10px;" data-i18n="heroP2">
+                Усі твої улюблені станції Суспільного, Хіт ФМ, Radio ROKS, FaeroFM — з обкладинками, програмою передач, історією, реальними Video-GIF, 5-смуговим еквалайзером, записом наступної пісні, ріалтонами на кнопковий телефон, Chromecast і окремими APK для <strong>Google TV / Xiaomi Mi Box</strong> та старого <strong>Android 2.3–10+</strong>!
+              </p>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+              <a class="btn-95 btn-download" href="downloads/Radiotochka95-Setup.exe" download data-i18n="dlWinSetup">
+                💾 ЗАВАНТАЖИТИ ДЛЯ WINDOWS (Setup .EXE)
+              </a>
+              <a class="btn-95" href="downloads/radiotochka-95.exe" download data-i18n="dlWinPort">
+                ⚡ Портативний .EXE
+              </a>
+              <a class="btn-95" style="background:#b8f5c8; color:#0a2a12;" href="downloads/Radiotochka95-Android-2.3-5.0.apk" download data-i18n="dlAndroid">
+                🤖 Android 2.3–10+ (.APK)
+              </a>
+              <a class="btn-95" style="background:#c4e4ff; color:#0a2244;" href="downloads/Radiotochka95-GoogleTV.apk" download data-i18n="dlGoogleTv">
+                📺 Google TV / Mi Box (.APK)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- GeoCities Animated GIF Strip -->
+        <div class="gif-bar" style="margin-top:10px;">
+          <img src="assets/geocities/on_air.gif" alt="ON AIR 90s" />
+          <img src="assets/geocities/spinning_cd.gif" alt="Spinning CD" />
+          <img src="assets/geocities/dancing_notes.gif" alt="Dancing Notes" />
+          <img src="assets/geocities/cassette_rec.gif" alt="Cassette Recording" />
+          <img src="assets/geocities/christmas_tree.gif" alt="New Year Tree" />
+          <img src="assets/geocities/garland_lights.gif" alt="Garland Lights" />
+          <img src="assets/geocities/tv_cast.gif" alt="Chromecast TV" />
+          <img src="button.gif" alt="Радіо-Точка 95 88x31" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Stations Section -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="stationsTitle">📡 Твої улюблені станції (прямий ефір у високій якості)</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <div class="vfd-box" style="margin-bottom:10px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+          <div>
+            <span class="vfd-amber" data-i18n="webPreviewLbl">▶ ВЕБ-ТЕСТ ПОТОКУ:</span>
+            <span id="web-now-station" data-i18n="webPreviewHint">Оберіть станцію нижче, щоб послухати прямо зараз у браузері</span>
+          </div>
+          <audio id="web-player" controls style="height:28px;"></audio>
+        </div>
+
+        <div class="stations-grid">
+          <div class="bevel-raised">
+            <strong>[1] Радіоточка (ДРТ-1)</strong><br />
+            <span style="font-size:12px;">Золоті хіти, мюзикли, ретро та українська естрада 70-90-х.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Радіоточка (192 kbps)', 'https://radio.ukr.radio/ur5-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[2] Українське Радіо (УР-1)</strong><br />
+            <span style="font-size:12px;">Перший канал • Новини, суспільні дискусії, авторські передачі.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Українське Радіо УР-1', 'https://radio.ukr.radio/ur1-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[3] Радіо Промінь (УР-2)</strong><br />
+            <span style="font-size:12px;">Музично-розмовний канал • Українські хіти, шоу та прем'єри.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Радіо Промінь УР-2', 'https://radio.ukr.radio/ur2-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[4] Радіо Культура (УР-3)</strong><br />
+            <span style="font-size:12px;">Класична музика, радіодрама, театр, літературні читання.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Радіо Культура УР-3', 'https://radio.ukr.radio/ur3-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[5] Тиса-ФМ (Ужгород)</strong><br />
+            <span style="font-size:12px;">Якісна музика та мовлення Суспільного із Закарпаття.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Тиса-ФМ', 'https://radio.ukr.radio/tysafm-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[6] Radio Ukraine Int. (УР-4)</strong><br />
+            <span style="font-size:12px;">Міжнародна служба Українського радіо для всього світу.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Radio Ukraine International', 'https://radio.ukr.radio/ur4-mp3')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[7] Хіт ФМ (96.4 FM • 320K)</strong><br />
+            <span style="font-size:12px;">Найбільші хіти — тільки хіти! Із живими обкладинками.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Хіт ФМ (320 kbps)', 'https://online.hitfm.ua/HitFM_HD')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[8] Radio ROKS (103.6 FM • 320K)</strong><br />
+            <span style="font-size:12px;">Рок. Тільки рок! Класика та сучасний рок у високій якості.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('Radio ROKS (320 kbps)', 'https://online.radioroks.ua/RadioROKS_HD')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+          <div class="bevel-raised">
+            <strong>[9] FaeroFM (Retro &amp; 2000s)</strong><br />
+            <span style="font-size:12px;">Радіо, яке поверне в найкращі часи — старі хіти 192 kbps.</span><br /><br />
+            <button class="btn-95" onclick="playPreview('FaeroFM (potok.faero.top)', 'https://potok.faero.top/')" data-i18n="btnListen">▶ Слухати</button>
+          </div>
+        </div>
+
+        <!-- Optional Independent Anti-War RU-language stations (NO federal/state channels) -->
+        <div id="ru-independent-box" class="bevel-sunken" style="margin-top:10px; background:rgba(0,0,0,0.05);">
+          <strong data-i18n="ruIndTitle">🕊 Незалежні російськомовні станції (БЕЗ федеральних/провоєнних каналів — ми проти війни):</strong>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:6px;">
+            <div class="bevel-raised" style="flex:1; min-width:240px;">
+              <strong>[10] RFI Русская служба (Франція)</strong><br />
+              <span style="font-size:11.5px;">Незалежне міжнародне мовлення з Парижа (96 kbps).</span><br /><br />
+              <button class="btn-95" onclick="playPreview('RFI Русский', 'https://rfienrusse64k.ice.infomaniak.ch/rfienrusse-64.mp3')" data-i18n="btnListen">▶ Слухати</button>
+            </div>
+            <div class="bevel-raised" style="flex:1; min-width:240px;">
+              <strong>[11] Радио Свобода (RFE/RL)</strong><br />
+              <span style="font-size:11.5px;">Незалежна антивоєнна редакція (Прага).</span><br /><br />
+              <button class="btn-95" onclick="playPreview('Радио Свобода', 'https://stream.radiojar.com/hcrb063nn3quv')" data-i18n="btnListen">▶ Слухати</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Real Screenshots Section -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="screensTitle">🖼 Живі скріншоти програми (клікніть для збільшення)</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <div class="screens-grid">
+          <div class="bevel-raised screen-card">
+            <img src="screenshots/screen_radiotochka.png" alt="Скріншот Радіо-Точка 1995" onclick="openLightbox(this.src, 'Режим «Радіо-Точка 1995» із гірляндою, крутилкою гучності, обкладинкою та звуковим DSP')" />
+            <p style="margin:6px 0 0;"><strong>1. Стиль «Радіо-Точка 1995»</strong> — бакелітовий корпус, динамік, VU-метри, обкладинка та новорічна гірлянда.</p>
+          </div>
+          <div class="bevel-raised screen-card">
+            <img src="screenshots/screen_newyear.png" alt="Скріншот Новорічна Гірлянда 1998" onclick="openLightbox(this.src, 'Нічний режим «Новорічна Гірлянда 1998» на Радіо Промінь із живим снігом та історією')" />
+            <p style="margin:6px 0 0;"><strong>2. Стиль «Новорічна Гірлянда 1998»</strong> — неонові лампочки, піксельний снігопад, 20-смуговий спектр і історія треків.</p>
+          </div>
+          <div class="bevel-raised screen-card">
+            <img src="screenshots/screen_geocities.png" alt="Скріншот GeoCities 1997" onclick="openLightbox(this.src, 'Стиль «GeoCities / Win95 1997» із програмою передач і будильником')" />
+            <p style="margin:6px 0 0;"><strong>3. Стиль «GeoCities / Win95 1997»</strong> — класичний Win95, анімовані 90s GIF, програма передач і будильник.</p>
+          </div>
+          <div class="bevel-raised screen-card">
+            <img src="screenshots/screen_chromecast.png" alt="Скріншот Chromecast і Запис" onclick="openLightbox(this.src, 'Вкладка Chromecast (ТБ) і керування записом наступної пісні')" />
+            <p style="margin:6px 0 0;"><strong>4. Chromecast (ТБ) і Запис</strong> — пошук телевізора/приставки в мережі та трансляція потоку з обкладинкою.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="featuresTitle">⚙ Можливості «Радіо-Точка 95» v1.3.1</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <table class="features-table">
+          <tr>
+            <th style="width:33%;" data-i18n="featCol1">🎨 90-ті, Новий Рік і Мови</th>
+            <th style="width:33%;" data-i18n="featCol2">📱 Кнопковий телефон і Запис</th>
+            <th style="width:34%;" data-i18n="featCol3">📺 Chromecast, Android і Оновлення</th>
+          </tr>
+          <tr>
+            <td data-i18n-html="featList1">
+              <ul>
+                <li><strong>3 ретро-скіни:</strong> Радіо-Точка 1995, Новорічна Гірлянда 1998, GeoCities / Win95 1997.</li>
+                <li><strong>Впорядкований інтерфейс:</strong> чиста верхня панель, без налізання тексту в кнопках і VFD-рамках, усі опції в <em>«Налаштування»</em>.</li>
+                <li><strong>Українська та Русский:</strong> вибір мови під час встановлення або одним кліком.</li>
+                <li><strong>Відлік до Нового року:</strong> живий VFD-таймер днів/годин/секунд + неонові гірлянди та сніг.</li>
+              </ul>
+            </td>
+            <td data-i18n-html="featList2">
+              <ul>
+                <li><strong>Цілі пісні без обривів:</strong> <em>«Скачати наступну (цілком)»</em> чекає початку треку й автостопиться в кінці.</li>
+                <li><strong>Кнопковий телефон (ПК і Android):</strong> анімований Nokia-екран, нарізка <strong>ріалтонів MP3</strong> із записів (на ПК ще й WAV 16kHz).</li>
+                <li><strong>Перекидання на мобілу:</strong> пряме копіювання на SD/USB або відправка по Bluetooth (<code>fsquirt.exe</code>).</li>
+                <li><strong>Обкладинки та історія:</strong> альбоми, мюзикли й розклад передач.</li>
+              </ul>
+            </td>
+            <td data-i18n-html="featList3">
+              <ul>
+                <li><strong>Оновлення з додатку та Video-GIF:</strong> перевірка <code>version.json</code>, реальні анімовані Video-GIF, повний екран <code>F11</code> і 5-смуговий еквалайзер!</li>
+                <li><strong>Окремий Google TV / Mi Box (.APK):</strong> інтерфейс під пульт (D-Pad), живий VFD-осцилограф, гірлянда і сніг на телевізорі!</li>
+                <li><strong>Android 2.3–10+ (.APK) + Chromecast:</strong> 3 теми, усі 11 станцій, запис, ріалтони й ТБ Cast (з Android 10+).</li>
+                <li><strong>«Звук Радіо-точки» DSP:</strong> теплий фільтр дротового радіо, VFD-спектр, VU-метри, будильник.</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Changelog Table -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="changelogTitle">📋 Що нового в оновленнях (Історія версій)</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body" data-i18n-html="changelogTable">
+        <table class="features-table">
+          <tr>
+            <th style="width:14%;">Версія</th>
+            <th style="width:22%;">Платформа</th>
+            <th style="width:64%;">Що додано та виправлено</th>
+          </tr>
+          <tr>
+            <td><strong>v1.3.1</strong><br><span style="color:#007700; font-size:11px;">● АКТУАЛЬНА</span></td>
+            <td>Windows PC + Сайт + Google TV</td>
+            <td>
+              <ul style="margin:2px 0; padding-left:18px;">
+                <li><strong>Виправлено фризи при відтворенні:</strong> прибрано щокадрове копіювання обкладинки/розкладу в UI, аудіо-буфер переведено на неблокуючий <code>try_lock()</code> зі стартовим запасом ~185 мс.</li>
+                <li><strong>Цифровий підпис SHA-256 + Windows PE-ресурси:</strong> додано іконку, UAC-маніфест (<code>asInvoker</code>), метадані версії в <code>.exe</code> та Authenticode-підпис із міткою часу.</li>
+                <li><strong>SEO-оптимізація сайту:</strong> додано <code>og_preview.png</code> (1200×630), <code>sitemap.xml</code>, <code>robots.txt</code> та Schema.org розмітку для пошуку Google.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>v1.3.0</strong></td>
+            <td>Windows PC + Google TV + Сайт</td>
+            <td>
+              <ul style="margin:2px 0; padding-left:18px;">
+                <li><strong>Окремий додаток для Google TV / Android TV:</strong> інтерфейс під пульт ДУ (D-Pad), ТБ-банер, 11 станцій, живий VFD-осцилограф, новорічний сніг/гірлянда, таймер сну та режим <em>«ТВ-Екран»</em> (ідеально для Xiaomi Mi Box!).</li>
+                <li><strong>Повноекранний режим (F11 / кнопка ⛶):</strong> розгортання плеєра на весь екран із адаптивною нижньою панеллю.</li>
+                <li><strong>Схована історія ефірів:</strong> «Останні пісні та ефіри» винесено у зручне спливаюче вікно по кнопці <em>«📜 Історія»</em>, щоб не забирати місце головного дизайну.</li>
+                <li><strong>Нова простора «✨ Панель крутості»:</strong> 6 реальних анімованих Video-GIF сцен (<em>Кібер-ПК</em>, <em>Зимове Кафе</em>, <em>Нічна Кімната</em>, <em>Міст</em>, <em>Неоновий Дощ</em>, <em>Стрімер</em>) + власні GIF, VFD-спектр, осцилограф і GeoCities 90s.</li>
+                <li><strong>Вкладки в налаштуваннях + 5-смуговий еквалайзер:</strong> зручні підвкладки (<em>Еквалайзер і Звук</em>, <em>Вигляд і Свято</em>, <em>Запис і GIF</em>, <em>Оновлення</em>), реальний EQ 60Hz–12kHz, 7 пресетів, Стерео та Баланс.</li>
+                <li><strong>Робоча «📻 Програма передач»:</strong> оновлено парсер <code>ukr.radio</code> із підсвічуванням <em>🔴 ЗАРАЗ В ЕФІРІ</em> та кнопкою оновлення.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>v1.2.0</strong></td>
+            <td>Windows PC + Android + Сайт</td>
+            <td>
+              <ul style="margin:2px 0; padding-left:18px;">
+                <li><strong>Android:</strong> додано ключові фічі ПК — 3 ретро-теми, піксельний сніг, гірлянда, відлік до НР, 11 станцій, УКР/РУС, запис наступної пісні, нарізка MP3-ріалтонів, таймер сну та <strong>ТБ Cast (тільки з Android 10+)</strong>.</li>
+                <li><strong>Windows PC:</strong> прибрано переповнення тексту в кнопках/VFD-рамках, розширено вікно, усі дрібні опції акуратно зібрані у вкладку <em>«⚙ Налаштування / Обнова»</em>.</li>
+                <li><strong>Кнопка 88×31 і сайт:</strong> нова ретро-кнопка <code>button.gif</code> на основі фірмового логотипу + таблиця змін на сайті.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>v1.1.1</strong></td>
+            <td>Windows PC + Сайт</td>
+            <td>Підключено автооновлення до <code>radiotochka95.netlify.app/version.json</code> із підтримкою мінорних патчів <code>X.Y.Z</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>v1.1.0</strong></td>
+            <td>Windows PC + Android + Сайт</td>
+            <td>Двомовність УКР/РУС, відлік до Нового року, вкладка «Кнопковий телефон» + нарізка ріалтонів MP3/WAV, перший APK для Android 2.3–5.0, логотип і незалежні антивоєнні станції.</td>
+          </tr>
+          <tr>
+            <td><strong>v1.0.0</strong></td>
+            <td>Windows PC + Сайт</td>
+            <td>Перший реліз на Rust: 3 скіни (Радіо-Точка 95, Новий Рік 98, GeoCities 97), Суспільне + Хіт ФМ / Radio ROKS / FaeroFM, запис ефіру, Chromecast, DSP «Радіо-точка» та ретро-сайт.</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 88x31 Retro Web Buttons & Add to Your Site -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="btnSectionTitle">🏷 Кнопка 88×31 (з нашого лого!) для вашого сайту та друзі</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between;">
+          <div style="flex:1; min-width:280px;">
+            <strong data-i18n="addBtnPrompt">Додайте нашу кнопку 88×31 на свій сайт або блог!</strong>
+            <div style="display:flex; align-items:center; gap:10px; margin:8px 0;">
+              <img src="button.gif" alt="Радіо-Точка 95" width="88" height="31" style="image-rendering:pixelated; border:0;" />
+              <button class="btn-95" onclick="copyButtonCode()" data-i18n="copyBtn">📋 Копіювати код кнопки</button>
+              <span id="copy-btn-ok" style="font-size:11.5px; font-weight:bold; display:none;">✔ OK!</span>
+            </div>
+            <textarea id="btn-embed-code" readonly rows="2" class="vfd-box" style="width:100%; font-size:11px; resize:none;">&lt;a href="https://radiotochka95.netlify.app/" target="_blank"&gt;&lt;img src="https://radiotochka95.netlify.app/button.gif" alt="Радіо-Точка 95" width="88" height="31" border="0"&gt;&lt;/a&gt;</textarea>
+          </div>
+
+          <div class="bevel-sunken" style="min-width:240px; text-align:center; background:rgba(0,0,0,0.06);">
+            <div style="font-weight:bold; margin-bottom:8px;" data-i18n="friendsTitle">Дружні кнопки (88×31):</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center; align-items:center;">
+              <a href="https://war.ukraine.ua/" target="_blank" rel="noopener"><img src="https://madebydimas.top/buttons/defend-ukraine.png" alt="Defend Ukraine" border="0" width="88" height="31" style="image-rendering:pixelated;" /></a>
+              <a href="http://madebydimas.top/" target="_blank" rel="noopener"><img src="http://madebydimas.top/button.gif" alt="madebydimas" border="0" width="88" height="31" style="image-rendering:pixelated;" /></a>
+              <a href="index.html"><img src="button.gif" alt="Радіо-Точка 95" border="0" width="88" height="31" style="image-rendering:pixelated;" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Support Project (Monobank Jar) + Legal Rules -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="donateTitle">🏦 Підтримати проєкт «Радіо-Точка 95» (Монобанка)</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body">
+        <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; margin-bottom:10px;">
+          <div style="flex:1; min-width:260px;">
+            <p style="margin:0 0 6px; font-size:13.5px;" data-i18n="donatePitch">
+              Подобається вайб старої радіоточки, неонові гірлянди й безкоштовний плеєр без реклами? Якщо маєш бажання та можливість — можеш <strong>добровільно пригостити автора кавою</strong> через офіційну Монобанку проєкту!
+            </p>
+            <div class="vfd-box" style="font-size:11.5px;">
+              <span class="vfd-amber">MONOBANK JAR:</span>
+              <a href="https://send.monobank.ua/jar/AEAPb4fVK6" target="_blank" rel="noopener noreferrer" style="color:#7aff8a; text-decoration:underline; word-break:break-all;">https://send.monobank.ua/jar/AEAPb4fVK6</a>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <a class="btn-95 btn-download" style="background:#1b8f3a; color:#ffffff; border-color:#7aff8a #0d4b1e #0d4b1e #7aff8a;" href="https://send.monobank.ua/jar/AEAPb4fVK6" target="_blank" rel="noopener noreferrer" data-i18n="donateBtn">
+              🫙 ПІДТРИМАТИ НА МОНОБАНКУ
+            </a>
+          </div>
+        </div>
+
+        <div class="bevel-sunken" style="background:rgba(255,255,255,0.88); color:#111; font-size:11.5px; line-height:1.45;" data-i18n-html="donateRules">
+          <strong>⚖ Важливі юридичні правила та умови підтримки (без проблем із законом):</strong>
+          <ul style="margin:4px 0 0; padding-left:18px;">
+            <li><strong>Виключно добровільний дарунок:</strong> будь-який переказ є добровільним безвідплатним дарунком фізичній особі — автору некомерційного хобі-проєкту (згідно зі ст. 717–730 ЦК України), а не оплатою товару, послуги, підписки чи реклами.</li>
+            <li><strong>Усе на 100% безкоштовно:</strong> додаток «Радіо-Точка 95» відкритий і безкоштовний для всіх («AS IS»). Переказ <strong>не надає</strong> жодних платних функцій, VIP-привілеїв, комерційних ліцензій, рекламних місць, а також не передбачає лотерей чи розіграшів.</li>
+            <li><strong>Не є державним або благодійним фондом:</strong> це особиста банка підтримки розробки, хостингу та тестування старого «заліза», а не офіційний публічний збір благодійної організації/фонду.</li>
+            <li><strong>Жодного зв'язку з мовниками:</strong> кошти не збираються від імені чи на користь АТ «НСТУ» (Суспільне), Хіт ФМ, Radio ROKS, FaeroFM або інших радіостанцій і не є платою за трансляцію чи музику.</li>
+            <li><strong>Безпека та вікові вимоги (18+):</strong> платіж обробляється виключно на захищеній сторінці АТ «Універсал Банк» (monobank); цей сайт не збирає дані платіжних карток. Перекази призначені для повнолітніх осіб (18+) або за згодою законних представників. З усіх питань: <a href="mailto:bogdanmykhemail096@gmail.com">bogdanmykhemail096@gmail.com</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Legal, Bugs & Fan Disclaimer -->
+    <div class="win-window">
+      <div class="win-titlebar">
+        <div class="win-title-left"><span data-i18n="footerTitle">ℹ Документи, Баги та Примітка</span></div>
+        <div class="win-title-btns"><span class="win-ctrl">_</span><span class="win-ctrl">□</span><span class="win-ctrl">×</span></div>
+      </div>
+      <div class="win-body" style="text-align:center;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-bottom:10px;">
+          <a class="btn-95" href="privacy.html" data-i18n="linkPrivacy">📄 Політика конфіденційності</a>
+          <a class="btn-95" href="terms.html" data-i18n="linkTerms">📜 Правила використання</a>
+          <a class="btn-95" href="bugs.html" data-i18n="linkBugs">🐞 Повідомити про баги</a>
+          <a class="btn-95" href="mailto:bogdanmykhemail096@gmail.com">✉ bogdanmykhemail096@gmail.com</a>
+        </div>
+
+        <hr class="rainbow-hr" />
+
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-bottom:10px;">
+          <img src="button.gif" alt="Радіо-Точка 95" />
+          <img src="assets/geocities/on_air.gif" alt="On Air" />
+        </div>
+
+        <p class="disclaimer-tiny" style="max-width:760px; margin:0 auto;" data-i18n-html="disclaimer">
+          <strong>Малесенька примітка:</strong> Ми не маємо жодного відношення до АТ «НСТУ» (Суспільне Мовлення), Українського Радіо, Радіо Промінь, Радіо Культура, Радіоточки чи інших згаданих станцій. Це <strong>чисто фанатська некомерційна розробка, створена штучним інтелектом</strong> у ретро-естетиці 90-х років. Ми не підтримуємо війну та не додаємо федеральні канали. Запитання та баги: <a href="mailto:bogdanmykhemail096@gmail.com">bogdanmykhemail096@gmail.com</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Screenshots -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <div class="win-window lightbox-inner" onclick="event.stopPropagation()">
+      <div class="win-titlebar">
+        <span id="lightbox-caption">Скріншот</span>
+        <button class="btn-95" style="padding:1px 6px;" onclick="closeLightbox()">×</button>
+      </div>
+      <div class="win-body">
+        <img id="lightbox-img" src="" alt="Screenshot zoom" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const I18N = {
+      uk: {
+        winTitle: "📻 РАДІО-ТОЧКА 95 v1.3.1 — ОФІЦІЙНА ФАН-СТОРІНКА (EST. 1995-2026)",
+        styleLabel: "Стиль:",
+        skin1: "📻 Радіо-точка 95",
+        skin2: "🎄 Новий Рік 98",
+        chkGarland: "🎄 Гірлянда",
+        chkSnow: "❄ Сніг",
+        chkNy: "⏳ Відлік НР",
+        specAd: "РЕКЛАМА:",
+        heroP1: "<strong>Пам'ятаєш, коли слухали з радіоточок?</strong> Тепла кухонна радіо-точка на стіні, Winamp 90-х, новорічні неонові гірлянди й магія GeoCities. Якщо хочеш згадати справжній вайб старого софтвейра — <strong>завантажуй наш додаток</strong>!",
+        heroP2: "Усі твої улюблені станції Суспільного, Хіт ФМ, Radio ROKS, FaeroFM — з обкладинками, програмою передач, історією, реальними Video-GIF, 5-смуговим еквалайзером, записом наступної пісні, ріалтонами на кнопковий телефон, Chromecast і окремими APK для <strong>Google TV / Xiaomi Mi Box</strong> та старого <strong>Android 2.3–10+</strong>!",
+        dlWinSetup: "💾 ЗАВАНТАЖИТИ ДЛЯ WINDOWS (Setup .EXE)",
+        dlWinPort: "⚡ Портативний .EXE",
+        dlAndroid: "🤖 Android 2.3–10+ (.APK)",
+        dlGoogleTv: "📺 Google TV / Mi Box (.APK)",
+        stationsTitle: "📡 Твої улюблені станції (прямий ефір у високій якості)",
+        webPreviewLbl: "▶ ВЕБ-ТЕСТ ПОТОКУ:",
+        webPreviewHint: "Оберіть станцію нижче, щоб послухати прямо зараз у браузері",
+        btnListen: "▶ Слухати",
+        ruIndTitle: "🕊 Незалежні російськомовні станції (БЕЗ федеральних/провоєнних каналів — ми проти війни):",
+        screensTitle: "🖼 Живі скріншоти програми (клікніть для збільшення)",
+        featuresTitle: "⚙ Можливості «Радіо-Точка 95» v1.3.1",
+        featCol1: "🎨 90-ті, Новий Рік і Мови",
+        featCol2: "📱 Кнопковий телефон і Запис",
+        featCol3: "📺 Chromecast, Android і Оновлення",
+        changelogTitle: "📋 Що нового в оновленнях (Історія версій)",
+        btnSectionTitle: "🏷 Кнопка 88×31 (з нашого лого!) для вашого сайту та друзі",
+        addBtnPrompt: "Додайте нашу кнопку 88×31 на свій сайт або блог!",
+        copyBtn: "📋 Копіювати код кнопки",
+        friendsTitle: "Дружні кнопки (88×31):",
+        donateTitle: "🏦 Підтримати проєкт «Радіо-Точка 95» (Монобанка)",
+        donatePitch: "Подобається вайб старої радіоточки, неонові гірлянди й безкоштовний плеєр без реклами? Якщо маєш бажання та можливість — можеш <strong>добровільно пригостити автора кавою</strong> через офіційну Монобанку проєкту!",
+        donateBtn: "🫙 ПІДТРИМАТИ НА МОНОБАНКУ",
+        footerTitle: "ℹ Документи, Баги та Примітка",
+        linkPrivacy: "📄 Політика конфіденційності",
+        linkTerms: "📜 Правила використання",
+        linkBugs: "🐞 Повідомити про баги",
+        disclaimer: "<strong>Малесенька примітка:</strong> Ми не маємо жодного відношення до АТ «НСТУ» (Суспільне Мовлення), Українського Радіо, Радіо Промінь, Радіо Культура, Радіоточки чи інших згаданих станцій. Це <strong>чисто фанатська некомерційна розробка, створена штучним інтелектом</strong> у ретро-естетиці 90-х років. Ми не підтримуємо війну та не додаємо федеральні канали. Запитання та баги: <a href=\"mailto:bogdanmykhemail096@gmail.com\">bogdanmykhemail096@gmail.com</a>."
+      },
+      ru: {
+        winTitle: "📻 РАДИО-ТОЧКА 95 v1.3.1 — ОФИЦИАЛЬНАЯ ФАН-СТРАНИЦА (EST. 1995-2026)",
+        styleLabel: "Стиль:",
+        skin1: "📻 Радио-точка 95",
+        skin2: "🎄 Новый Год 98",
+        chkGarland: "🎄 Гирлянда",
+        chkSnow: "❄ Снег",
+        chkNy: "⏳ Отсчёт НГ",
+        specAd: "РЕКЛАМА:",
+        heroP1: "<strong>Помнишь, как слушали радиоточки?</strong> Тёплая радиоточка на стене, Winamp 90-х, новогодние неоновые гирлянды и магия GeoCities. Если хочешь вспомнить настоящий вайб старого софта — <strong>скачивай наше приложение</strong>!",
+        heroP2: "Любимые станции Суспільного, Хит ФМ, Radio ROKS, FaeroFM и независимые антивоенные радиостанции — с обложками, программой передач, реальными Video-GIF, 5-полосным эквалайзером, записью следующей песни, реалтонами для кнопочных телефонов, Chromecast и отдельными APK для <strong>Google TV / Xiaomi Mi Box</strong> и <strong>Android 2.3–10+</strong>!",
+        dlWinSetup: "💾 СКАЧАТЬ ДЛЯ WINDOWS (Setup .EXE)",
+        dlWinPort: "⚡ Портативный .EXE",
+        dlAndroid: "🤖 Android 2.3–10+ (.APK)",
+        dlGoogleTv: "📺 Google TV / Mi Box (.APK)",
+        stationsTitle: "📡 Любимые радиостанции (прямой эфир в высоком качестве)",
+        webPreviewLbl: "▶ ВЕБ-ТЕСТ ПОТОКА:",
+        webPreviewHint: "Выберите станцию ниже, чтобы послушать прямо сейчас в браузере",
+        btnListen: "▶ Слушать",
+        ruIndTitle: "🕊 Независимые русскоязычные станции (БЕЗ федеральных/провоенных каналов — мы против войны):",
+        screensTitle: "🖼 Живые скриншоты программы (кликните для увеличения)",
+        featuresTitle: "⚙ Возможности «Радио-Точка 95» v1.3.1",
+        featCol1: "🎨 90-е, Новый Год и Языки",
+        featCol2: "📱 Кнопочный телефон и Запись",
+        featCol3: "📺 Chromecast, Android и Обновление",
+        changelogTitle: "📋 Что нового в обновлениях (История версий)",
+        btnSectionTitle: "🏷 Кнопка 88×31 (из нашего лого!) для вашего сайта и друзья",
+        addBtnPrompt: "Добавьте нашу кнопку 88×31 на свой сайт или блог!",
+        copyBtn: "📋 Копировать код кнопки",
+        friendsTitle: "Дружественные кнопки (88×31):",
+        donateTitle: "🏦 Поддержать проект «Радио-Точка 95» (Монобанка)",
+        donatePitch: "Нравится вайб старой радиоточки, неоновые гирлянды и бесплатный плеер без рекламы? Если есть желание и возможность — можешь <strong>добровольно угостить автора кофе</strong> через официальную Монобанку проекта!",
+        donateBtn: "🫙 ПОДДЕРЖАТЬ НА МОНОБАНКУ",
+        footerTitle: "ℹ Документы, Баги и Примечание",
+        linkPrivacy: "📄 Политика конфиденциальности",
+        linkTerms: "📜 Правила использования",
+        linkBugs: "🐞 Сообщить о баге",
+        disclaimer: "<strong>Маленькое примечание:</strong> Мы не имеем никакого отношения к АО «НСТУ» (Суспільне), Українському Радіо и остальным указанным вещателям. Это <strong>чисто фанатская некоммерческая разработка, созданная с помощью ИИ</strong> в стиле 90-х. Мы не поддерживаем войну и не добавляем федеральные каналы. Почта для багов: <a href=\"mailto:bogdanmykhemail096@gmail.com\">bogdanmykhemail096@gmail.com</a>."
+      }
+    };
+
+    const ORIG_HTML = {};
+    document.querySelectorAll('[data-i18n-html]').forEach(el => { ORIG_HTML[el.dataset.i18nHtml] = el.innerHTML; });
+    const RU_HTML = {
+      featList1: "<ul><li><strong>3 ретро-скина:</strong> Радио-Точка 1995, Новогодняя Гирлянда 1998, GeoCities / Win95 1997.</li><li><strong>Упорядоченный интерфейс:</strong> чистая верхняя панель, без вылезания текста в кнопках и VFD-рамках, все опции в <em>«Настройки»</em>.</li><li><strong>Українська и Русский:</strong> выбор языка при установке или одним кликом.</li><li><strong>Отсчёт до Нового года:</strong> живой VFD-таймер + неоновые лампочки и пиксельный снег.</li></ul>",
+      featList2: "<ul><li><strong>Целые песни без обрывов:</strong> <em>«Скачать следующую (целиком)»</em> ждёт начала трека и автостопится в конце.</li><li><strong>Кнопочный телефон (ПК и Android):</strong> анимированный Nokia-экран, нарезка <strong>реалтонов MP3</strong> из записей (на ПК ещё WAV 16kHz).</li><li><strong>Сброс на телефон:</strong> копирование на SD/USB-флешку или отправка по Bluetooth (<code>fsquirt.exe</code>).</li><li><strong>Обложки и история:</strong> альбомы, мюзиклы и расписание передач.</li></ul>",
+      featList3: "<ul><li><strong>Обновление из приложения и Video-GIF:</strong> проверка <code>version.json</code>, реальные анимированные Video-GIF, полный экран <code>F11</code> и 5-полосный эквалайзер!</li><li><strong>Отдельный Google TV / Mi Box (.APK):</strong> интерфейс под пульт (D-Pad), живой VFD-осциллограф, гирлянда и снег на телевизоре!</li><li><strong>Android 2.3–10+ (.APK) + Chromecast:</strong> 3 темы, все 11 станций, запись, реалтоны и ТВ Cast (с Android 10+).</li><li><strong>«Звук Радио-точки» DSP:</strong> тёплый фильтр проводного радио, VFD-спектр, VU-метры, будильник.</li></ul>",
+      changelogTable: "<table class=\"features-table\"><tr><th style=\"width:14%;\">Версия</th><th style=\"width:22%;\">Платформа</th><th style=\"width:64%;\">Что добавлено и исправлено</th></tr><tr><td><strong>v1.3.1</strong><br><span style=\"color:#007700; font-size:11px;\">● АКТУАЛЬНАЯ</span></td><td>Windows PC + Сайт + Google TV</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Исправлены фризы при воспроизведении:</strong> убрано покадровое копирование обложки/расписания в UI, аудиобуфер переведён на неблокирующий <code>try_lock()</code> со стартовым буфером ~185 мс.</li><li><strong>Цифровая подпись SHA-256 + Windows PE-ресурсы:</strong> добавлены иконка, UAC-манифест (<code>asInvoker</code>), свойства версии в <code>.exe</code> и Authenticode-подпись с меткой времени.</li><li><strong>SEO-оптимизация сайта:</strong> добавлены <code>og_preview.png</code> (1200×630), <code>sitemap.xml</code>, <code>robots.txt</code> и Schema.org разметка для поиска Google.</li></ul></td></tr><tr><td><strong>v1.3.0</strong></td><td>Windows PC + Google TV + Сайт</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Отдельное приложение для Google TV / Android TV:</strong> интерфейс под пульт (D-Pad), ТВ-баннер, 11 станций, живой VFD-осциллограф, новогодний снег/гирлянда, таймер сна и режим <em>«ТВ-Экран»</em> (идеально для Xiaomi Mi Box!).</li><li><strong>Полноэкранный режим (F11 / кнопка ⛶):</strong> разворачивание плеера на весь экран с адаптивной нижней панелью.</li><li><strong>Скрытая история эфиров:</strong> «Последние песни и эфиры» вынесены в отдельное всплывающее окно по кнопке <em>«📜 История»</em>, освобождая главный экран.</li><li><strong>Новая просторная «✨ Панель крутости»:</strong> 6 реальных анимированных Video-GIF сцен (<em>Кибер-ПК</em>, <em>Зимнее Кафе</em>, <em>Ночная Комната</em>, <em>Мост</em>, <em>Неоновый Дождь</em>, <em>Стример</em>) + свои GIF, VFD-спектр, осциллограф и GeoCities 90s.</li><li><strong>Вкладки в настройках + 5-полосный эквалайзер:</strong> подвкладки (<em>Эквалайзер</em>, <em>Оформление</em>, <em>Запись и GIF</em>, <em>Обновление</em>), реальный EQ 60Hz–12kHz, 7 пресетов, Стерео и Баланс.</li><li><strong>Рабочая «📻 Программа передач»:</strong> обновлён парсер <code>ukr.radio</code> с подсветкой <em>🔴 СЕЙЧАС В ЭФИРЕ</em> и кнопкой обновления.</li></ul></td></tr><tr><td><strong>v1.2.0</strong></td><td>Windows PC + Android + Сайт</td><td><ul style=\"margin:2px 0; padding-left:18px;\"><li><strong>Android:</strong> добавлены ключевые фичи ПК — 3 ретро-темы, пиксельный снег, гирлянда, отсчёт до НГ, 11 станций, УКР/РУС, запись следующей песни, нарезка MP3-реалтонов, таймер сна и <strong>ТВ Cast (только с Android 10+)</strong>.</li><li><strong>Windows PC:</strong> исправлено переполнение текста в кнопках/VFD-рамках, расширено окно, все мелкие опции собраны во вкладку <em>«⚙ Настройки / Обнова»</em>.</li><li><strong>Кнопка 88×31 и сайт:</strong> новая ретро-кнопка <code>button.gif</code> на основе логотипа + таблица изменений на сайте.</li></ul></td></tr><tr><td><strong>v1.1.1</strong></td><td>Windows PC + Сайт</td><td>Подключено автообновление к <code>radiotochka95.netlify.app/version.json</code> с поддержкой минорных патчей <code>X.Y.Z</code>.</td></tr><tr><td><strong>v1.1.0</strong></td><td>Windows PC + Android + Сайт</td><td>Двуязычие УКР/РУС, отсчёт до Нового года, вкладка «Кнопочный телефон» + нарезка реалтонов MP3/WAV, первый APK для Android 2.3–5.0, логотип и независимые антивоенные станции.</td></tr><tr><td><strong>v1.0.0</strong></td><td>Windows PC + Сайт</td><td>Первый релиз на Rust: 3 скина (Радио-Точка 95, Новый Год 98, GeoCities 97), Суспільне + Хит ФМ / Radio ROKS / FaeroFM, запись эфира, Chromecast, DSP «Радио-точка» и ретро-сайт.</td></tr></table>",
+      donateRules: "<strong>⚖ Важные юридические правила и условия поддержки (без проблем с законом):</strong><ul style=\"margin:4px 0 0; padding-left:18px;\"><li><strong>Исключительно добровольный дар:</strong> любой перевод является добровольным безвозмездным дарением физическому лицу — автору некоммерческого хобби-проекта (по ст. 717–730 ГК Украины), а не оплатой товара, услуги, подписки или рекламы.</li><li><strong>Всё на 100% бесплатно:</strong> приложение «Радио-Точка 95» открыто и бесплатно для всех («AS IS»). Перевод <strong>не даёт</strong> никаких платных функций, VIP-привилегий, коммерческих лицензий, рекламных мест и не предусматривает лотерей или розыгрышей.</li><li><strong>Не является государственным или благотворительным фондом:</strong> это личная банка поддержки разработки, хостинга и тестирования старого «железа», а не официальный публичный сбор благотворительной организации/фонда.</li><li><strong>Никакой связи с вещателями:</strong> средства не собираются от имени или в пользу АО «НСТУ» (Суспільне), Хит ФМ, Radio ROKS, FaeroFM либо других радиостанций и не являются платой за трансляцию или музыку.</li><li><strong>Безопасность и возрастные требования (18+):</strong> платёж обрабатывается исключительно на защищённой странице АО «Универсал Банк» (monobank); этот сайт не собирает данные банковских карт. Переводы предназначены для совершеннолетних (18+) или с согласия законных представителей. По всем вопросам: <a href=\"mailto:bogdanmykhemail096@gmail.com\">bogdanmykhemail096@gmail.com</a>.</li></ul>"
+    };
+
+    let currentLang = 'uk';
+    function setSiteLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('lang-uk').classList.toggle('active', lang === 'uk');
+      document.getElementById('lang-ru').classList.toggle('active', lang === 'ru');
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.dataset.i18n;
+        if (dict[k]) el.innerHTML = dict[k];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const k = el.dataset.i18nHtml;
+        el.innerHTML = lang === 'ru' && RU_HTML[k] ? RU_HTML[k] : (ORIG_HTML[k] || el.innerHTML);
+      });
+      updateCountdown();
+    }
+
+    function setSiteTheme(theme) {
+      document.body.className = theme === 'theme-geocities' ? '' : theme;
+      document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.themeBtn === theme);
+      });
+    }
+
+    function toggleGarland() {
+      const on = document.getElementById('toggle-garland').checked;
+      document.getElementById('garland').style.display = on ? 'flex' : 'none';
+    }
+
+    function toggleCountdown() {
+      const on = document.getElementById('toggle-ny').checked;
+      document.getElementById('ny-countdown').style.display = on ? 'block' : 'none';
+    }
+
+    let snowEnabled = true;
+    function toggleSnow() {
+      snowEnabled = document.getElementById('toggle-snow').checked;
+      if (!snowEnabled) {
+        const ctx = snowCanvas.getContext('2d');
+        ctx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+      }
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      const targetYear = now.getFullYear() + 1;
+      const ny = new Date(targetYear, 0, 1, 0, 0, 0);
+      const diff = Math.max(0, Math.floor((ny - now) / 1000));
+      const d = Math.floor(diff / 86400);
+      const h = String(Math.floor((diff % 86400) / 3600)).padStart(2, '0');
+      const m = String(Math.floor((diff % 3600) / 60)).padStart(2, '0');
+      const s = String(diff % 60).padStart(2, '0');
+      const lbl = currentLang === 'ru'
+        ? `🎄 ДО НОВОГО ${targetYear} ГОДА: ${d} дн. ${h}:${m}:${s} ★`
+        : `🎄 ДО НОВОГО ${targetYear} РОКУ: ${d} дн. ${h}:${m}:${s} ★`;
+      document.getElementById('ny-countdown-text').textContent = lbl;
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    function playPreview(name, url) {
+      const player = document.getElementById('web-player');
+      document.getElementById('web-now-station').textContent = (currentLang === 'ru' ? 'Сейчас играет: ' : 'Зараз грає: ') + name;
+      player.src = url;
+      player.play().catch(() => {});
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    function copyButtonCode() {
+      const box = document.getElementById('btn-embed-code');
+      box.select();
+      box.setSelectionRange(0, 99999);
+      navigator.clipboard.writeText(box.value).catch(() => document.execCommand('copy'));
+      const ok = document.getElementById('copy-btn-ok');
+      ok.style.display = 'inline';
+      setTimeout(() => { ok.style.display = 'none'; }, 2500);
+    }
+
+    if (window.location.protocol.startsWith('http')) {
+      const base = window.location.href.replace(/\/[^\/]*$/, '/');
+      document.getElementById('btn-embed-code').value =
+        `<a href="${base}" target="_blank"><img src="${base}button.gif" alt="Радіо-Точка 95" width="88" height="31" border="0"></a>`;
+    }
+
+    // Retro 90s Pixel Snowfall
+    const snowCanvas = document.getElementById('snow-canvas');
+    const sctx = snowCanvas.getContext('2d');
+    const flakes = Array.from({ length: 48 }, (_, i) => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      vy: 0.4 + (i % 4) * 0.35,
+      size: i % 4 === 0 ? 3 : 2,
+      phase: i * 0.7
+    }));
+
+    function resizeSnow() {
+      snowCanvas.width = window.innerWidth;
+      snowCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeSnow);
+    resizeSnow();
+
+    function drawSnow() {
+      if (snowEnabled) {
+        sctx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+        sctx.fillStyle = 'rgba(235, 248, 255, 0.78)';
+        for (const f of flakes) {
+          f.y += f.vy;
+          f.x += Math.sin(f.y * 0.015 + f.phase) * 0.35;
+          if (f.y > snowCanvas.height) { f.y = -4; f.x = Math.random() * snowCanvas.width; }
+          sctx.fillRect(Math.round(f.x), Math.round(f.y), f.size, f.size);
+        }
+      }
+      requestAnimationFrame(drawSnow);
+    }
+    requestAnimationFrame(drawSnow);
+  </script>
+</body>
+</html>
